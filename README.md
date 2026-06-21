@@ -1,3 +1,8 @@
+#Hi there! 👋 I'm Nayan Adhikari
+🚀 AI Engineer | ML Devloper | Tech Enthusiast
+🎓 3rd-year Student | Problem Solver | Innovator 
+
+
 # 💫 About Me:
 💡 A technology enthusiast with a strong passion for Artificial Intelligence, Machine Learning, and Software Development. I enjoy learning new technologies, solving complex problems, and creating impactful digital solutions. Beyond coding, I value curiosity, teamwork, and continuous self-improvement. Always eager to take on new challenges, collaborate with like-minded people, and grow both technically and professionally while contributing to meaningful projects.
 
